@@ -39,6 +39,10 @@ Start a new session and say "help me decide".
 
 ### claude.ai
 
+Quickest: download [decision-deck.zip](https://github.com/Alyzein77/decision-deck-skill/raw/main/decision-deck.zip), then in claude.ai open Settings, find the Skills section and upload it. Start a new chat and say "help me decide".
+
+Or build the zip yourself:
+
 1. Zip the `decision-deck` folder, so that the zip contains the folder itself with `SKILL.md` inside it:
 
    ```bash
